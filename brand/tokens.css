@@ -1,0 +1,14 @@
+:root {
+  --obsidian: #0c0c0c;
+  --carbon: #171717;
+  --graphite: #292929;
+  --marble: #e8e4da;
+  --ivory: #f5f2ea;
+  --stone: #a6a198;
+  --aureate: #c6ab70;
+  --ink-stone: #5e5951;
+  --editorial: "Baskervville", "Baskerville", "Liberation Serif", Georgia, serif;
+  --functional: "Inter", system-ui, sans-serif;
+  --computational: "IBM Plex Mono", ui-monospace, monospace;
+  --reconstruct: 720ms;
+}

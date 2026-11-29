@@ -1,0 +1,17 @@
+# CPython 3.12, Linux x86_64, CUDA 12.6
+torch==2.7.0
+triton==3.3.0
+xformers==0.0.30
+unsloth==2025.5.9
+unsloth-zoo==2025.5.11
+transformers==4.51.3
+peft==0.15.2
+bitsandbytes==0.45.5
+accelerate==1.7.0
+trl==0.15.2
+datasets==3.6.0
+pyarrow==19.0.1
+diffusers==0.33.1
+numpy==1.26.4
+pandas==2.2.3
+gguf==0.16.3
